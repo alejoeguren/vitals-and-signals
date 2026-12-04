@@ -36,6 +36,16 @@
   
   
   
+  
+  <item>
+    <title>Ep. 016 — The AI Answering Your Doctor&apos;s Phone Got Hacked Twice</title>
+    <description>Assort Health&apos;s AI voice agent answers patient calls for thousands of doctors, and the $1.2 billion startup has now had its second security incident in months. Three weeks later it still can&apos;t say whether patient data was touched. Ale and Chloe dig into who has to tell patients, why the practice holds the bag, and what to ask your vendor this week. Plus: the FDA&apos;s open question on AI-written radiology reports, a $30M bet on home-health paperwork, and a hospital study on keeping patient messages in-house.</description>
+    <pubDate>Fri, 04 Dec 2026 10:20:46 +0000</pubDate>
+    <enclosure url="https://alejoeguren.github.io/vitals-and-signals/episodes/ep016-podcast-2026-12-04.mp3" length="11680331" type="audio/mpeg"/>
+    <guid isPermaLink="false">vitals-and-signals-ep016</guid>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
     <title>Ep. 015 — OpenAI Breaks Its Promise on Your Health Chats</title>
     <description>In July, OpenAI promised that ChatGPT Health conversations using your medical records would never train its models, whatever your settings. As of November 19, that promise is gone, while hospitals using OpenAI&apos;s business products keep the stronger protections. Ale and Chloe argue over whether training on health chats helps patients, and why the patient&apos;s version comes with a toggle while the hospital&apos;s comes with a contract. Plus: the NHS starts the world&apos;s largest AI breast-screening trial, the FDA clears AI that predicts five-year breast cancer risk, and Great Ormond Street puts AI agents to work on paperwork.</description>
